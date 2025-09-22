@@ -1,8 +1,10 @@
 # Objectbox Inspector for Objectbox
 
-[![pub package](https://img.shields.io/pub/v/objectbox_inspector.svg)](https://pub.dev/packages/objectbox_inspector)
+[![pub package](https://img.shields.io/pub/v/objectbox_inspector.svg)](https://pub.dev/packages/objectbox_inspector_plus)
 
 This package provides a visual interface for all the classes annotated with `@Entity` in [ObjectBox](https://pub.dev/packages/objectbox).
+
+Folked from [![pub package](https://img.shields.io/pub/v/objectbox_inspector.svg)](https://pub.dev/packages/objectbox_inspector)
 
 <img src="./assets/demo.gif" width="250"/>
 
@@ -43,16 +45,16 @@ The Search is not complete yet. It only supports basic types.
 
 ## Usage
 
-To use the Objectbox Inspector, you need to add the `objectbox_inspector` and [objectbox_inspector_generator](https://pub.dev/packages/objectbox_inspector_generator) dependency to your project.
+To use the Objectbox Inspector, you need to add the `objectbox_inspector` and [objectbox_inspector_generator](https://pub.dev/packages/objectbox_inspector_generator_plus) dependency to your project.
 
 > Note: Obviosly `objectbox` itself is required.
 
 ```yaml
 dependencies:
-  objectbox_inspector: latest
+  objectbox_inspector_plus: latest
 
 dev_dependencies:
-  objectbox_inspector_generator: latest
+  objectbox_inspector_generator_plus: latest
 ```
 
 After running `flutter pub get`, you can run the `objectbox_inspector` command to generate the inspector.
