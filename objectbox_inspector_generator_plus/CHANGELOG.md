@@ -1,3 +1,11 @@
+## 1.0.10
+
+* packages version increased
+
+## 1.0.9
+
+* deprecations removed and fixed
+
 ## 1.0.8
 
 * Improves GitHub Actions testing workflow.

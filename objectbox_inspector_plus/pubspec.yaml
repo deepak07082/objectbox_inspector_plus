@@ -1,6 +1,6 @@
 name: objectbox_inspector_plus
 description: "A visual interface for all the classes annotated with @Entity in ObjectBox."
-version: 1.0.9
+version: 1.0.10
 homepage: https://github.com/ccosnean/objectbox-inspector/tree/main/objectbox_inspector
 
 environment:
