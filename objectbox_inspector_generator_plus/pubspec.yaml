@@ -10,10 +10,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  build: ^4.0.0
-  analyzer: ^8.2.0
-  objectbox: ^4.3.1
-  source_gen: ^4.0.1
+  build: ^4.0.2
+  analyzer: ^8.3.0
+  objectbox: ^5.0.0
+  source_gen: ^4.0.2
   dart_style: ^3.1.2
   pub_semver: ^2.2.0
 
